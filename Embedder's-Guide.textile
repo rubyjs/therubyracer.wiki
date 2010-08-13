@@ -1,0 +1,9 @@
+
+h2. Overview
+
+"Embedding" javascript into your ruby application is a fancy way of saying the capability to do three things.
+# evaluate javascript code from within ruby
+  @cxt.eval('7 * 6') #=> 42
+# call ruby code from inside javascript.
+  @cxt['say'] = lambda {|str, times| str * times}
+  @cxt.eval('say("Hello ", 3) #=> "Hello Hello Hello "
