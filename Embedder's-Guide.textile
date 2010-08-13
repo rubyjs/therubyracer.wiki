@@ -11,8 +11,5 @@ h2. Overview
   fun = @cxt.eval('(function times(lhs, rhs) { lhs * rhs })')
   fun.call(7, 6) #=> 42
 
-As we'll see, there are a lot of crevices and crenellations around these cases, but basically, that's all there is to it.
 
-h3. Evaluating JavaScript source from Ruby
-
-The Ruby Racer can evaluate any syntactically valid string (or IO stream) of javascript. It does this inside the Context object.
+[[Accessing-Ruby-Objects-From-JavaScript]]
