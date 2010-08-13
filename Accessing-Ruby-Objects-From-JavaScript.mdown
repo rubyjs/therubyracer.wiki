@@ -1,15 +1,8 @@
 # Accessing Ruby Objects from V8
 
-The upcoming version of [The Ruby Racer](http://github.com/cowboyd/therubyracer) will see some significant
-changes to the way Ruby objects are reflected into the javascript runtime and how you the programmer
-can control the way that those ruby objects appear.
+[[The Ruby Racer]] supports [[pluggable strategies | Pluggable Ruby Access]] for accessing your Ruby objects from within JavaScript, but there is a *default strategy* which is how things work out of the box.
 
-Most of these changes were precipitated from the experience of integrating The Ruby Racer with the [Rednode](http://github.com/aslakhellesoy/rednode) and [RDom](http://github.com/svenfuchs/rdom) projects.
-Both efforts have run up against the shortcomings in the way Ruby objects are embedded into JavaScript, and
-as a result have both had a large hand in crafting the improvements which I'm about to describe. Many thanks got to [Aslak Hellesoy](http://blog.aslakhellesoy.com/) and [Sven Fuchs](http://www.artweb-design.de/svenfuchs) for helping to
-flush out all the various issues.
-
-In picking the default strategy, there were three principles that I wanted to adhere to
+There are three principles to this default access strategy.
 
 1. **Do what I mean**
 
