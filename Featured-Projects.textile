@@ -3,3 +3,9 @@ h1. Hydra
 "http://www.github.com/ngauthier/hydra":http://www.github.com/ngauthier/hydra
 
 Hydra uses therubyracer to run Javascript and JSON files through jslint as part of a ruby project's standard testing suite. See Hydra's "Getting Started":http://wiki.github.com/ngauthier/hydra/getting-started page for more information.
+
+h1. Cucumber
+
+"http://cukes.info":cukes.info
+
+Cucumber lets software development teams describe how software should behave in plain text. It uses therubyracer to bind to features implemented in JavaScript.
