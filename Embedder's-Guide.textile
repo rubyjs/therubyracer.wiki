@@ -1,6 +1,6 @@
 h2. Overview
 
-"Embedding" javascript into your ruby application is a fancy way of saying the capability to do three things.
+"Embedding" javascript into your Ruby application is a fancy way of saying the capability to do three things.
 # evaluate JavaScript code from within Ruby
   @cxt = V8::Context.new
   @cxt.eval('7 * 6') #=> 42
@@ -12,3 +12,7 @@ h2. Overview
   fun.call(7, 6) #=> 42
 
 As we'll see, there are a lot of crevices and crenellations around these cases, but basically, that's all there is to it.
+
+h3. Evaluating JavaScript source from Ruby
+
+The Ruby Racer can evaluate any syntactically valid string (or IO stream) of javascript. It does this inside the Context object.
