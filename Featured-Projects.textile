@@ -9,3 +9,9 @@ h1. Cucumber
 "http://cukes.info":cukes.info
 
 Cucumber lets software development teams describe how software should behave in plain text. It uses therubyracer to bind to features implemented in JavaScript.
+
+h1. Ice
+
+"http://github.com/ludicast/ice":http://github.com/ludicast/ice
+
+Javascript templates for Ruby (similar to Laminate and Liquid)
