@@ -1,0 +1,5 @@
+h1. Hydra
+
+"http://www.github.com/ngauthier/hydra":http://www.github.com/ngauthier/hydra
+
+Hydra uses therubyracer to run Javascript and JSON files through jslint as part of a ruby project's standard testing suite. See Hydra's "Getting Started":http://wiki.github.com/ngauthier/hydra/getting-started page for more information.
