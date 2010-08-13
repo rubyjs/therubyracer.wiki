@@ -1,9 +1,9 @@
 h1. TheRubyRacer
 
-h2. [[Coding Conventions]]
-
-Description of the coding conventions between C and ruby.
-
 h2. [[Featured Projects]]
 
 Projects that use therubyracer.
+
+h2. [[Coding Conventions]]
+
+Description of the coding conventions between C and ruby.
