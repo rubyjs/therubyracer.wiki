@@ -1,0 +1,24 @@
+h2. C/C++ Naming Conventions
+
+Ruby classes represented in C are prefixed with 'V8' , and use underscores to separate the components.
+
+* V8_C_Object
+* V8_C_FunctionTemplate
+
+global functions are perl case and prefixed with rr_ e.g.
+
+* rr_getref()
+* rr_wrap_function()
+
+
+class methods that correspond to native V8 methods
+* V8_C_Context__GetCurrent()
+
+instance methods that correspond to native V8 methods
+* V8_C_Context_Enter()
+
+class methods that are only available in ruby (discouraged)
+* V8_C_Context__open()
+
+instance methods that are only availble in ruby
+* V8_C_Context_open()
