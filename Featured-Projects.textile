@@ -10,8 +10,8 @@ h1. Cucumber
 
 Cucumber lets software development teams describe how software should behave in plain text. It uses therubyracer to bind to features implemented in JavaScript.
 
-h1. Ice
+h1. Opal
 
-"http://github.com/ludicast/ice":http://github.com/ludicast/ice
+"http://www.github.com/adambeynon/opal":http://www.github.com/adambeynon/opal
 
-Javascript templates for Ruby (similar to Laminate and Liquid)
+Opal is a ruby runtime and compiler for running ruby within the browser. It uses therubyracer to run compiled javascript 'server side' mainly for opals'  implementation of rpsec, as well as a small REPL environment.
