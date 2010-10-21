@@ -1,6 +1,6 @@
 h1. Hydra
 
-"http://www.github.com/ngauthier/hydra":http://www.github.com/ngauthier/hydra
+"http://github.com/ngauthier/hydra":http://github.com/ngauthier/hydra
 
 Hydra uses therubyracer to run Javascript and JSON files through jslint as part of a ruby project's standard testing suite. See Hydra's "Getting Started":http://wiki.github.com/ngauthier/hydra/getting-started page for more information.
 
@@ -18,7 +18,7 @@ Javascript templates for Ruby (similar to Laminate and Liquid)
 
 h1. Opal
 
-"http://www.github.com/adambeynon/opal":http://www.github.com/adambeynon/opal
+"http://github.com/adambeynon/opal":http://github.com/adambeynon/opal
 
 Opal is a ruby runtime and compiler for running ruby within the browser. It uses therubyracer to run compiled javascript 'server side' mainly for opals'  implementation of rpsec, as well as a small REPL environment.
 
