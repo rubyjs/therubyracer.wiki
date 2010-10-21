@@ -21,3 +21,9 @@ h1. Opal
 "http://www.github.com/adambeynon/opal":http://www.github.com/adambeynon/opal
 
 Opal is a ruby runtime and compiler for running ruby within the browser. It uses therubyracer to run compiled javascript 'server side' mainly for opals'  implementation of rpsec, as well as a small REPL environment.
+
+h1. Rednode
+
+"http://github.com/cowboyd/rednode":http://github.com/cowboyd/rednode
+
+Rednode is pure ruby implementation of the "node.js":http://nodejs.org platform. Ruby classes can be called from within node.js applications, and node.js applications can be invoked from and embedded into Ruby code.
