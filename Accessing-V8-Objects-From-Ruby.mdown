@@ -177,9 +177,4 @@ method of `V8::Function`.
     circle2.area          #=> 9Π
     circle2.circumference #=> 6Π
 
-Interestingly, when used as a constructor, a JavaScript function is almost completely indistinguishable from a Ruby class. 
-This apparent duality between classes and functions is behind the decision to [represent Ruby classes reflected into JavaScript as functions](/2010/06/30/accessing-ruby-objects-from-V8#classes)
-
-The driving goal in all of these cases is the ability to author intuitive, tightly bound JavaScript, which necessarily doesn't 
-involve evaluating strings to get what you want done. In closing, if there is something missing from this API you think would 
-be useful, I would love to [hear about it](http://github.com/cowboyd/therubyracer/issues)
+Interestingly, when used as a constructor, a JavaScript function is almost completely indistinguishable from a Ruby class.
