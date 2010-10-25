@@ -1,10 +1,9 @@
+## Embedding
+Talking to 
 
-# Embedding
+* [[Accessing V8 Objects From Ruby]]
+* [[Accessing Ruby Objects From JavaScript]]
 
-How your Ruby environment and your JavaScript environment interact.
+## Featured Projects
 
-## [[Accessing V8 Objects From Ruby]]
-
-## [[Accessing Ruby Objects From V8]]
-
-# Featured Projects
+A non-exhaustive [Featured Projects[list of projects]] using The Ruby Racer
