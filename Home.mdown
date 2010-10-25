@@ -1,9 +1,6 @@
 ## Embedding
-Talking to 
 
 * [[Accessing V8 Objects From Ruby]]
 * [[Accessing Ruby Objects From JavaScript]]
 
-## Featured Projects
-
-A non-exhaustive [Featured Projects[list of projects]] using The Ruby Racer
+A [[list of projects|Featured Projects]] using The Ruby Racer
