@@ -1,3 +1,4 @@
+# therubyracer: Featured Projects
 # Hydra
 
 [http://github.com/ngauthier/hydra](http://github.com/ngauthier/hydra)
