@@ -60,7 +60,7 @@ The Ruby Racer re-uses this convention for reflecting Ruby objects into JavaScri
 
     class Random
       def number
-        (Kernel.rand * 100).to_i
+        rand 100
       end
     end
     
