@@ -47,7 +47,7 @@ We can now access this object from within JavaScript
 Ruby procs and methods can also be directly embedded into javascript and will behave just like a function
 
     cxt['foo'] = proc {|times| f.foo(times)}
-    cxt['footoo] = f.method(:foo)
+    cxt['footoo'] = f.method(:foo)
     
     cxt.eval('foo(3)') #=> "foofoofoo"
     cxt.eval('footoo(1)') #=> "foo"
