@@ -11,6 +11,6 @@ Possible variants:
    - Therubyracer - cross-compile
    - **PROLEM**: can't run tests at current platform. Maybe [Wine](http://www.winehq.org/)?
 
-4. Compile v8 with GYP and MSVC and then convert resulting library in MinGW format. Didn't try it.
+4. Compile v8 with GYP and MSVC and then convert resulting library in MinGW format. **Didn't try it**.
 
-5. Patch GYP to support MinGW toolchain. Volunteers?
+5. Patch GYP to support MinGW toolchain. **Volunteers**?
