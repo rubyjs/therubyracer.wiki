@@ -23,7 +23,7 @@ There are three principles to this default access strategy.
     JavaScript has been used since its earliest beginnings to provide a eval-safe sandbox in which anonymous code
     can be executed without posing any danger to the host system. To enable this type of development, one of the
     design goals of The Ruby Racer is for developers to be have the freedom to build their JavaScript environments
-    confident that the framework won't introduce silently introduce dangerous security holes. Unsafe behavior must
+    confident that the framework won't silently introduce dangerous security holes. Unsafe behavior must
     be explicitly included into the default JavaScript runtime.
 
 ## Basic Access
