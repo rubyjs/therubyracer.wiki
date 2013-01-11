@@ -31,6 +31,6 @@ Rednode is pure ruby implementation of the [node.js](http://nodejs.org) platform
 
 # ValuationUP
 
-[valuationup.com](https://www.valuationup.com/)
+[https://www.valuationup.com](https://www.valuationup.com/)
 
 ValuationUP helps entrepreneurs understand what drives the value of their businesses, by breaking down management accounts in a rich browser-based dashboard, helping them unpack the numbers and what they actually mean. ValuationUP uses therubyracer to execute the same JS on the server-side for PDF generation with Prawn, allowing us to program complex financial models for the frontend and reuse them effectively on the backend as well.
