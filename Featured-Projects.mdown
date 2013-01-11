@@ -28,3 +28,9 @@ Opal is a ruby runtime and compiler for running ruby within the browser. It uses
 [http://github.com/cowboyd/rednode](http://github.com/cowboyd/rednode)
 
 Rednode is pure ruby implementation of the [node.js](http://nodejs.org) platform. Ruby classes can be called from within node.js applications, and node.js applications can be invoked from and embedded into Ruby code.
+
+# ValuationUP
+
+[valuationup.com](https://www.valuationup.com/)
+
+ValuationUP helps entrepreneurs understand what drives the value of their businesses, by breaking down management accounts in a rich browser-based dashboard, helping them unpack the numbers and what they actually mean. ValuationUP uses therubyracer to execute the same JS on the server-side for PDF generation with Prawn, allowing us to program complex financial models for the frontend and reuse them effectively on the backend as well.
